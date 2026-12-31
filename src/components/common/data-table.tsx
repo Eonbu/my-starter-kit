@@ -11,6 +11,8 @@ import {
   rowSortingFeature,
   sortFn_alphanumeric,
   sortFn_basic,
+  sortFn_datetime,
+  sortFn_text,
   tableFeatures,
   useTable,
   type ColumnDef,
@@ -40,7 +42,13 @@ export const dataTableFeatures = tableFeatures({
   sortedRowModel: createSortedRowModel(),
   paginatedRowModel: createPaginatedRowModel(),
   filterFns: { includesString: filterFn_includesString },
-  sortFns: { alphanumeric: sortFn_alphanumeric, basic: sortFn_basic },
+  // v9는 열의 값에 따라 정렬 함수를 자동으로 고르므로, 후보를 모두 등록해야 한다.
+  sortFns: {
+    alphanumeric: sortFn_alphanumeric,
+    basic: sortFn_basic,
+    datetime: sortFn_datetime,
+    text: sortFn_text,
+  },
 })
 
 export function DataTable<TData extends RowData>({
