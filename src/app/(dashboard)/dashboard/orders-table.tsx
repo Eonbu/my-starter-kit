@@ -43,10 +43,6 @@ const columns = helper.columns([
 
 export function OrdersTable({ orders }: { orders: Order[] }) {
   return (
-    <DataTable
-      columns={columns}
-      data={orders}
-      searchPlaceholder="주문 검색"
-    />
+    <DataTable columns={columns} data={orders} searchPlaceholder="주문 검색" />
   )
 }

@@ -93,7 +93,8 @@ function CopyCommand() {
         size="icon-sm"
         aria-label="명령어 복사"
         onClick={async () => {
-          if (!(await copy(INSTALL_COMMAND))) toast.error("복사하지 못했습니다.")
+          if (!(await copy(INSTALL_COMMAND)))
+            toast.error("복사하지 못했습니다.")
         }}
       >
         {copied ? <Check /> : <Copy />}

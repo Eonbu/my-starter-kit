@@ -35,9 +35,7 @@ export function MobileNav() {
       <SheetContent side="left">
         <SheetHeader>
           <SheetTitle>{siteConfig.name}</SheetTitle>
-          <SheetDescription className="sr-only">
-            사이트 메뉴
-          </SheetDescription>
+          <SheetDescription className="sr-only">사이트 메뉴</SheetDescription>
         </SheetHeader>
         <nav aria-label="모바일 메뉴" className="flex flex-col gap-1 px-4">
           {mainNav.map(({ title, href, icon: Icon }) => (

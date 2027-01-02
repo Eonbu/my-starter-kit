@@ -129,7 +129,9 @@ export function DataTable<TData extends RowData>({
       </div>
       <div className="flex items-center justify-end gap-2">
         <span className="text-xs text-muted-foreground">
-          {table.getPageCount() === 0 ? 0 : table.state.pagination.pageIndex + 1}
+          {table.getPageCount() === 0
+            ? 0
+            : table.state.pagination.pageIndex + 1}
           {" / "}
           {table.getPageCount()}
         </span>

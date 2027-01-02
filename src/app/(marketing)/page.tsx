@@ -38,7 +38,7 @@ export default function HomePage() {
         <h1 className="max-w-2xl text-3xl font-semibold tracking-tight break-keep sm:text-4xl">
           설정은 건너뛰고 바로 개발을 시작하세요
         </h1>
-        <p className="max-w-xl text-sm text-muted-foreground break-keep">
+        <p className="max-w-xl text-sm break-keep text-muted-foreground">
           {siteConfig.description}
         </p>
         <div className="flex flex-wrap justify-center gap-3">

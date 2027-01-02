@@ -1,7 +1,10 @@
 import { cn } from "@/lib/utils"
 
 // 페이지 본문의 최대 너비와 좌우 여백을 통일한다.
-export function Container({ className, ...props }: React.ComponentProps<"div">) {
+export function Container({
+  className,
+  ...props
+}: React.ComponentProps<"div">) {
   return (
     <div
       className={cn("mx-auto w-full max-w-5xl px-4 sm:px-6", className)}
