@@ -26,6 +26,12 @@ if [[ "$SLACK_WEBHOOK_URL" != https://hooks.slack.com/* ]]; then
   exit 0
 fi
 
+# jq가 없으면 아무 표시 없이 알림이 빠지므로 원인을 알린다.
+if ! command -v jq >/dev/null; then
+  echo "slack-notify: jq를 찾을 수 없어 알림을 건너뜁니다. jq를 설치하거나 PATH를 확인하세요." >&2
+  exit 0
+fi
+
 project=$(basename "${CLAUDE_PROJECT_DIR:-$PWD}")
 
 payload=$(jq -c \
