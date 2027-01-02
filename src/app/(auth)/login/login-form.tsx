@@ -82,7 +82,7 @@ export function LoginForm() {
         </Field>
         <Button type="submit" size="lg" disabled={isSubmitting}>
           {isSubmitting && <Spinner />}
-          로그인
+          로그인하기
         </Button>
       </FieldGroup>
     </form>

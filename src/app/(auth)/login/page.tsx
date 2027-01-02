@@ -1,9 +1,11 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 
 import {
   Card,
   CardContent,
   CardDescription,
+  CardFooter,
   CardHeader,
   CardTitle,
 } from "@/components/ui/card"
@@ -22,6 +24,15 @@ export default function LoginPage() {
       <CardContent>
         <LoginForm />
       </CardContent>
+      <CardFooter className="justify-center gap-1 text-muted-foreground">
+        계정이 없으신가요?
+        <Link
+          href="/signup"
+          className="font-medium text-foreground underline underline-offset-4"
+        >
+          회원가입
+        </Link>
+      </CardFooter>
     </Card>
   )
 }
